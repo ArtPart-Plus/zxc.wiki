@@ -1,6 +1,10 @@
 Welcome to the zxc wiki! https://vk.com/away.php?to=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D4EFdSSLnvfo&cc_key=
 https://github.com/Fistim/DemoExam
 
+vidiki
+1: https://youtu.be/gPUAFf-dcXQ
+2: https://youtu.be/MUzxdqTNQUI
+
  
 ![image](https://user-images.githubusercontent.com/62940041/163838707-a516b218-e033-4c67-8eed-03725dd59025.png)
 
