@@ -5,6 +5,8 @@ vidiki
 1: https://youtu.be/gPUAFf-dcXQ
 2: https://youtu.be/MUzxdqTNQUI
 
+капибары без смс и регистрации: http://starkur.tilda.ws
+
  
 ![image](https://user-images.githubusercontent.com/62940041/163838707-a516b218-e033-4c67-8eed-03725dd59025.png)
 
